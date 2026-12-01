@@ -10,13 +10,13 @@
     "gateway"
   ],
   "license": "MIT",
-  "homepage": "https://github.com/sseegebarth/n8n-nodes-sap-odata#readme",
+  "homepage": "https://github.com/avanaihq/n8n-nodes-sap-odata#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sseegebarth/n8n-nodes-sap-odata.git"
+    "url": "https://github.com/avanaihq/n8n-nodes-sap-odata.git"
   },
   "bugs": {
-    "url": "https://github.com/sseegebarth/n8n-nodes-sap-odata/issues"
+    "url": "https://github.com/avanaihq/n8n-nodes-sap-odata/issues"
   },
   "author": {
     "name": "Sascha Seegebarth",

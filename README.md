@@ -51,7 +51,7 @@ After installation, restart n8n.
 
 ```bash
 cd ~/.n8n/nodes
-npm install github:sseegebarth/n8n-nodes-sap-odata
+npm install github:avanaihq/n8n-nodes-sap-odata
 ```
 
 ### Option 4: Docker
@@ -267,7 +267,7 @@ Enable "Ignore SSL Issues" in credentials (development only!).
 ## Development
 
 ```bash
-git clone https://github.com/sseegebarth/n8n-nodes-sap-odata.git
+git clone https://github.com/avanaihq/n8n-nodes-sap-odata.git
 cd n8n-nodes-sap-odata
 
 npm install
@@ -286,5 +286,5 @@ Sascha Seegebarth (sascha.seegebarth@avanai.io)
 
 ## Support
 
-- **Issues**: [GitHub Issues](https://github.com/sseegebarth/n8n-nodes-sap-odata/issues)
+- **Issues**: [GitHub Issues](https://github.com/avanaihq/n8n-nodes-sap-odata/issues)
 - **SAP OData Documentation**: [SAP Help Portal](https://help.sap.com/viewer/product/SAP_GATEWAY/)
